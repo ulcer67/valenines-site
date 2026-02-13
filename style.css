@@ -1,0 +1,101 @@
+html{
+    height: 100%;
+    width: 100%;
+}
+h1{
+    color: #d41145;
+    text-align: center;
+}
+
+@font-face{
+    font-family: 'oliver' ;
+    src: url('Oliver-Regular.ttf')
+    format('truetype');
+}
+body{
+    background-color: #e96689;
+    font-family: 'oliver';
+}
+.dogs{
+    max-width: 200px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.answerbuttons{
+   text-align: center ; 
+   word-spacing: 20px;
+}
+.links{
+    text-decoration: none;
+    color: #cf3961;
+    padding: 15px 26px;
+    border: 2px solid #cf3961;
+    border-radius: 5px ;
+    background-color: #ec808e;
+}
+a:hover{
+    color: red;
+    border: 2px solid red;
+}
+
+.hearts-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-10vh) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.spark {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    animation: explode 1s ease-out forwards;
+}
+
+@keyframes explode {
+    0% {
+        transform: scale(0);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(4);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(8);
+        opacity: 0;
+    }
+}
+
+@keyframes explode {
+    0% {
+        transform: scale(0);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(3);
+        opacity: 0;
+    }
+}
